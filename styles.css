@@ -56,7 +56,7 @@
     border: none;
 }
 
-form a{
+form > a{
     color: white;
     display: flex;
     justify-content: end;
@@ -90,8 +90,9 @@ form a{
      font-size: 18px;
 }
 
-.formSide a img{
+.formSide > a > img{
     width: 30px;
+    margin-top: 10px;
 }
 
 /* styling for formImgSide */
